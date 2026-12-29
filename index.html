@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Primadapp</title>
+<meta name="description" content="La cuenta de las primadas">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d1716">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://primada.app/">
+<meta property="og:title" content="Primadapp">
+<meta property="og:description" content="La cuenta de las primadas">
+<meta property="og:image" content="https://primada.app/icons/tarjeta.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#0d1716;color:#e2eeec;font:400 16px/1.5 'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{min-height:100vh;min-height:100svh;max-width:480px;margin:0 auto;padding:40px 20px calc(28px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+.marca{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-bottom:40px}
+h1{font-size:48px;line-height:1.1;font-weight:700;letter-spacing:-.03em}
+h1 span{color:#2DD4BF}
+.marca p{color:#8aa3a0;font-size:18px;margin-top:12px}
+.b{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:14px;background:#2DD4BF;color:#0d1716;font-weight:700;font-size:17px;text-decoration:none}
+.n{color:#8aa3a0;text-align:center;font-size:15px;margin:12px auto 0;max-width:300px;text-wrap:balance}
+.o{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:20px;color:#2DD4BF;font:500 16px 'Instrument Sans',system-ui,sans-serif;background:none;border:0;width:100%;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid #e2eeec;outline-offset:3px}
+.android .ip,body:not(.android) .an{display:none}
+</style>
+</head>
+<body>
+<main>
+  <div class="marca"><h1>Primad<span>app</span></h1><p>La cuenta de las primadas</p></div>
+  <div class="ip">
+    <a class="b" href="https://testflight.apple.com/join/vQkT4A7n">Instalar en iPhone</a>
+    <p class="n">Apple te pide bajar antes TestFlight. Es gratis.</p>
+    <button class="o" type="button">Tengo Android</button>
+  </div>
+  <div class="an">
+    <a class="b" href="https://play.google.com/apps/internaltest/4701736441449964195">Instalar en Android</a>
+    <p class="n">Antes, pasale tu correo de Gmail a quien te invitó.</p>
+    <button class="o" type="button">Tengo iPhone</button>
+  </div>
+</main>
+<script>
+var c=document.body.classList;if(/android/i.test(navigator.userAgent))c.add('android');
+document.querySelectorAll('.o').forEach(function(b){b.onclick=function(){c.toggle('android')}});
+</script>
+</body>
+</html>
